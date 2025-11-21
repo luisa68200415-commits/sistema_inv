@@ -1,0 +1,102 @@
+/* ✅ CONTENIDO */
+.contenido{
+  padding:20px;
+}
+/* ✅ Tablas */
+.table-container{
+  background:#fff;
+  padding:20px;
+  border-radius:12px;
+  margin-bottom:25px;
+  box-shadow:0 4px 12px rgba(0,0,0,0.15);
+}
+.table-title{
+  background:var(--top-bg);
+  padding:10px;
+  color:#fff;
+  margin-bottom:10px;
+  text-align:center;
+  border-radius:8px;
+  font-weight:bold;
+  letter-spacing:.5px;
+}
+table{
+  width:100%;
+  border-collapse:collapse;
+  background:#fff;
+}
+thead th{
+  background:var(--sidebar-hover);
+  color:#fff;
+  padding:10px;
+  font-size:14px;
+}
+tbody td{
+  padding:10px;
+  text-align:center;
+  border-bottom:1px solid #ddd;
+}
+tbody tr:hover{
+  background:#f0f4ff;
+}
+/* ✅ Acciones */
+.acciones span{
+  cursor:pointer;
+  padding:5px 8px;
+  margin:0 4px;
+  border-radius:6px;
+  transition:0.2s;
+  font-size:18px;
+}
+.edit:hover{
+  background:#d9f0ff;
+}
+.delete:hover{
+  background:#ffd6d6;
+}
+/* Botón agregar */
+.btn-new{
+  background:#ffc107;
+  padding:10px 14px;
+  border:0;
+  border-radius:6px;
+  cursor:pointer;
+  font-weight:bold;
+  transition:.2s;
+}
+.btn-new:hover{
+  background:#e0a900;
+}
+/* DropDown Personalizado */
+.select-box {
+  position: relative;
+}
+.select-btn {
+  width: 100%;
+  padding: 6px;
+  background: #e7ecff;
+  border: 1px solid #0653FA;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 13px;
+}
+.options {
+  display: none;
+  position: absolute;
+  width: 100%;
+  background: #fff;
+  border: 1px solid #0653FA;
+  border-radius: 6px;
+  list-style: none;
+  margin-top: 5px;
+  padding: 0;
+  z-index: 10;
+}
+.options li {
+  padding: 8px;
+  cursor: pointer;
+}
+.options li:hover {
+  background: #0653FA;
+  color: #fff;
+}

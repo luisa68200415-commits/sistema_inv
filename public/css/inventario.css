@@ -1,0 +1,113 @@
+/* 🎨 PALETA DE COLORES */
+:root{
+  --sidebar-bg:#152238;
+  --sidebar-hover:#1E3A5F;
+  --top-bg:#0058A8;
+  --text-white:#fff;
+  --card-bg: #202b3f;
+  --card-hover:#1b2435;
+}
+*{box-sizing:border-box;}
+body{
+  margin:0;
+  font-family: Arial, Helvetica, sans-serif;
+  background:#e9ecf1;
+}
+.layout{
+  display:flex;
+  height:100vh;
+}
+/* 🧭 SIDEBAR */
+.sidebar{
+  width:240px;
+  background:var(--sidebar-bg);
+  color:var(--text-white);
+  padding:15px;
+  position:fixed;
+  left:0; top:0; bottom:0;
+}
+.sidebar-logo{
+  display:flex;
+  align-items:center;
+  gap:10px;
+  margin-bottom:25px;
+}
+.sidebar-logo img{
+  width:40px;
+  border-radius:8px;
+}
+.sidebar-menu{
+  list-style:none;
+  padding:0;
+}
+.sidebar-menu li a{
+  display:flex;
+  align-items:center;
+  gap:10px;
+  padding:10px 12px;
+  text-decoration:none;
+  color:var(--text-white);
+  border-radius:6px;
+  font-size:14px;
+  transition:0.2s;
+}
+.sidebar-menu li a:hover{
+  background:var(--sidebar-hover);
+  transform:translateX(4px);
+}
+.sidebar-section{
+  font-size:13px;
+  opacity:0.60;
+  display:block;
+  margin:15px 0 5px 5px;
+}
+/* 📌 CONTENIDO PRINCIPAL */
+.main-content{
+  margin-left:240px;
+  width:calc(100% - 240px);
+}
+/* Barra superior */
+.topbar{
+  background:var(--top-bg);
+  color:var(--text-white);
+  display:flex;
+  justify-content:space-between;
+  padding:14px 20px;
+  align-items:center;
+  box-shadow:0 4px 10px rgba(0,0,0,0.12);
+}
+/* Dashboard */
+.dashboard{
+  padding:20px;
+  display:grid;
+  grid-template-columns:repeat(auto-fit, minmax(230px,1fr));
+  gap:20px;
+}
+.card{
+  background:var(--card-bg);
+  color:#fff;
+  padding:20px;
+  border-radius:10px;
+  display:flex;
+  flex-direction:column;
+  justify-content:center;
+  align-items:center;
+  text-align:center;
+  transition:0.25s;
+}
+.card:hover{
+  background: var(--card-hover);
+  transform:scale(1.04);
+}
+.card i{
+  font-size:36px;
+  margin-bottom:10px;
+}
+.count{
+  background:#ffc107;
+  color:#111;
+  padding:5px 12px;
+  border-radius:6px;
+  font-weight:bold;
+  margin-top:8px;
+}
